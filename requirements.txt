@@ -1,0 +1,8 @@
+soundfile==0.13.1
+soxr==1.1.0
+numpy==2.4.6
+tkinterdnd2==0.4.3
+
+# build and tests only
+pyinstaller==6.20.0
+mutagen==1.47.0
